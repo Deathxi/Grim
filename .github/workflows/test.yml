@@ -28,6 +28,11 @@ jobs:
           test ! -f main.py
           test ! -f requirements.txt
           test ! -f .github/workflows/deploy.yml
+          test ! -f HOTFIXES.md
+          test ! -f AGENTS.md
+          test ! -f OPERATIONS_SECURITY.md
+          test ! -f BACKUP_RESTORE.md
+          test ! -f CHANGELOG.md
           test ! -d tests
           test ! -d systemd
           test ! -d scripts
